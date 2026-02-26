@@ -3,7 +3,6 @@ import { useLocation, useNavigate } from 'react-router-dom';
 import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/Card';
 import { CircularProgress } from '../components/CircularProgress';
 import type { AnalysisResult } from '../utils/skillExtractor';
-import type { StandardizedAnalysisEntry } from '../utils/schema';
 import { calculateLiveScore } from '../utils/skillExtractor';
 import { updateAnalysis } from '../utils/storage';
 import { 

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/Card';
-import { analyzeJD, type AnalysisResult } from '../utils/skillExtractor';
+import { analyzeJD } from '../utils/skillExtractor';
 import { saveAnalysis } from '../utils/storage';
 import { FileText, Building2, Briefcase, Sparkles, AlertTriangle } from 'lucide-react';
 

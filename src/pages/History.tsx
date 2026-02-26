@@ -1,17 +1,14 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/Card';
-import { getHistoryWithStatus, deleteAnalysis, getHistory } from '../utils/storage';
+import { Card, CardContent, CardHeader } from '../components/ui/Card';
+import { getHistoryWithStatus, deleteAnalysis } from '../utils/storage';
 import type { StandardizedAnalysisEntry } from '../utils/schema';
 import { 
   History, 
   Trash2, 
   Eye, 
-  Building2, 
-  Briefcase, 
-  Target,
-  Calendar,
-  AlertTriangle
+  AlertTriangle,
+  Calendar
 } from 'lucide-react';
 
 export const HistoryPage: React.FC = () => {

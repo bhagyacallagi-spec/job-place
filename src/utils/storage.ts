@@ -1,5 +1,5 @@
 import type { AnalysisResult } from './skillExtractor';
-import { isValidAnalysisEntry, sanitizeAnalysisEntry, type StandardizedAnalysisEntry } from './schema';
+import { sanitizeAnalysisEntry, type StandardizedAnalysisEntry } from './schema';
 
 const STORAGE_KEY = 'placement_readiness_history';
 const CORRUPTED_KEY = 'placement_readiness_corrupted_count';
